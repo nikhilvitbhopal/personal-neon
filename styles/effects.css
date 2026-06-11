@@ -1,0 +1,119 @@
+.calendar-surface .fc {
+  color: #00ffff;
+  font-family: var(--font-space-mono), monospace;
+}
+
+.calendar-surface .fc-toolbar-title {
+  color: #00ffff;
+  font-family: var(--font-share-tech), monospace;
+  text-shadow: 0 0 12px rgba(0, 255, 255, .8);
+}
+
+.calendar-surface .fc-button {
+  background: rgba(0, 0, 0, .45) !important;
+  border: 1px solid rgba(0, 255, 255, .5) !important;
+  color: #00ffff !important;
+  border-radius: 0 !important;
+  text-transform: uppercase !important;
+}
+
+.calendar-surface .fc-scrollgrid,
+.calendar-surface td,
+.calendar-surface th {
+  border-color: rgba(0, 255, 255, .18) !important;
+}
+
+.calendar-surface .fc-daygrid-day.fc-day-today {
+  background: rgba(0, 255, 255, .08) !important;
+}
+
+/* CRT Screen Curve Effect */
+.crt-curve {
+  position: relative;
+  overflow: hidden;
+}
+
+.crt-curve::before {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  z-index: 2;
+  background-size: 100% 2px, 3px 100%;
+  pointer-events: none;
+}
+
+.crt-curve::after {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: rgba(18, 16, 16, 0.1);
+  opacity: 0;
+  z-index: 2;
+  pointer-events: none;
+  animation: flicker 0.15s infinite;
+}
+
+.screen-vignette {
+  box-shadow: inset 0 0 100px rgba(0,0,0,0.5);
+}
+
+/* Holographic Shimmer Effect */
+.holographic-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.holographic-shimmer::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 0%,
+    rgba(0, 255, 255, 0.05) 30%,
+    rgba(182, 0, 255, 0.1) 50%,
+    rgba(0, 255, 255, 0.05) 70%,
+    transparent 100%
+  );
+  transform: rotate(-45deg);
+  animation: holo-shimmer 4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes holo-shimmer {
+  0% { transform: translate(-30%, -30%) rotate(-45deg); }
+  50% { transform: translate(10%, 10%) rotate(-45deg); }
+  100% { transform: translate(-30%, -30%) rotate(-45deg); }
+}
+
+/* Holographic Text Effect */
+.holographic-text {
+  background: linear-gradient(
+    90deg,
+    #00ffff,
+    #b600ff,
+    #00ffff
+  );
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: holo-text 3s linear infinite;
+}
+
+@keyframes holo-text {
+  0% { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}

@@ -1,0 +1,13 @@
+.typing-text {
+  animation: typing 0.8s steps(42, end);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.glitch-text {
+  animation: glitch 2s infinite;
+}
+
+.floating {
+  animation: float 4s ease-in-out infinite;
+}

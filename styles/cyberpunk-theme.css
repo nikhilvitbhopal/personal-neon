@@ -1,0 +1,16 @@
+:root {
+  --neon-black: #0a0e27;
+  --neon-cyan: #00ffff;
+  --neon-purple: #b600ff;
+  --neon-magenta: #ff0080;
+  --neon-green: #00ff41;
+  --neon-orange: #ff6600;
+  --neon-yellow: #ffff00;
+  --font-share-tech: 'Share Tech Mono', 'JetBrains Mono', monospace;
+  --font-space-mono: 'Space Mono', 'Courier New', monospace;
+}
+
+.crt-shell {
+  border-radius: 8px;
+  filter: saturate(1.08) contrast(1.04);
+}

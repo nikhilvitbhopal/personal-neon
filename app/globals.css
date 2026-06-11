@@ -1,0 +1,56 @@
+@import '../styles/cyberpunk-theme.css';
+@import '../styles/animations.css';
+@import '../styles/effects.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-neon-black text-neon-cyan;
+    background-image: radial-gradient(circle at 50% 0%, #1a0b2e 0%, #0a0e27 100%);
+    background-attachment: fixed;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0a0e27;
+  color: #00ffff;
+  font-family: var(--font-space-mono), monospace;
+  letter-spacing: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: #00ffff;
+  color: #0a0e27;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, .35);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 255, 255, .55);
+}
